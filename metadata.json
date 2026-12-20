@@ -1,0 +1,6 @@
+{
+  "name": "LP Message",
+  "description": "Premium dark purple messaging app with real-time private chats, online presence, user profiles, and audio/video calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">LP Message</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_reels">Reels</string>
+    <string name="tab_create">Create</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_profile">Profile</string>
+    <string name="your_story">Your Story</string>
+    <string name="online_label">Online</string>
+    <string name="offline_label">Offline</string>
+    <string name="next_phase_call_notice">Live audio &amp; video calling arrives in the next phase.</string>
+    <string name="next_phase_live_notice">Live streaming arrives in the next phase.</string>
+    <string name="next_phase_auth_notice">Login, Firebase sync &amp; cloud media uploads arrive in the next phase.</string>
+    <string name="cd_brand_logo">LP Message logo</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_like_post">Like post</string>
+    <string name="cd_comment">Comments</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_bookmark">Save post</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_pick_photo">Pick photo from gallery</string>
+    <string name="cd_audio_call">Start audio call</string>
+    <string name="cd_video_call">Start video call</string>
+    <string name="cd_edit_profile">Edit profile</string>
+</resources>
